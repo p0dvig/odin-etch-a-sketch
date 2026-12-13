@@ -28,6 +28,10 @@ function generateGrid(size) {
       cell.classList.toggle("cell");
       cell.style.width = `${cellPx}px`;
       cell.style.height = `${cellPx}px`;
+      /* Hover effect – darken the cell when the mouse is over it */
+      cell.addEventListener('mouseenter', () => {
+        cell.style.backgroundColor = '#000';
+      });
       row.appendChild(cell);
     }
     container.appendChild(row);
